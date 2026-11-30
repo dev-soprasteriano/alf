@@ -345,7 +345,7 @@ dependencies:
     .agents/skills/diagnosing-bugs/agents/openai.yaml: sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b
     .agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh: sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503
     .agents/skills/domain-modeling/ADR-FORMAT.md: sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0
-    .agents/skills/domain-modeling/GLOSSARY-FORMAT.md: sha256:21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801
+    .agents/skills/domain-modeling/GLOSSARY-FORMAT.md: sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6
     .agents/skills/domain-modeling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .agents/skills/domain-modeling/SKILL.md: sha256:a9483800c4fd7bd05537fc0af1dbaf4d07fc86ed60a35451b4830fc54a88a013
     .agents/skills/domain-modeling/agents/openai.yaml: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
@@ -426,7 +426,7 @@ dependencies:
     .agents/skills/to-spec/agents/openai.yaml: sha256:1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb
     .agents/skills/to-spec/apm.yml: sha256:1fbb76efc965b9f2e943037219af8f11d24d59bb559f3ca0001b8dc8fc1f5782
     .agents/skills/to-tickets/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
-    .agents/skills/to-tickets/SKILL.md: sha256:5fe52e91b84b0a57fd56b626e297514f4acdd15a92225551e77d53f7cb7ee856
+    .agents/skills/to-tickets/SKILL.md: sha256:992040d668e7da7df936dcf1115a6432a3cb1a78f7bd6bf9a9755a949cf30905
     .agents/skills/to-tickets/agents/openai.yaml: sha256:21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090
     .agents/skills/to-tickets/apm.yml: sha256:4006f8039ce38a00933d5e57f63b0ee737ff3ad3d6808a4fa7f362a78b491901
     .agents/skills/triage/AGENT-BRIEF.md: sha256:7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f
@@ -471,7 +471,7 @@ dependencies:
     .claude/skills/diagnosing-bugs/agents/openai.yaml: sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b
     .claude/skills/diagnosing-bugs/scripts/hitl-loop.template.sh: sha256:35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503
     .claude/skills/domain-modeling/ADR-FORMAT.md: sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0
-    .claude/skills/domain-modeling/GLOSSARY-FORMAT.md: sha256:21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801
+    .claude/skills/domain-modeling/GLOSSARY-FORMAT.md: sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6
     .claude/skills/domain-modeling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .claude/skills/domain-modeling/SKILL.md: sha256:a9483800c4fd7bd05537fc0af1dbaf4d07fc86ed60a35451b4830fc54a88a013
     .claude/skills/domain-modeling/agents/openai.yaml: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
@@ -552,7 +552,7 @@ dependencies:
     .claude/skills/to-spec/agents/openai.yaml: sha256:1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb
     .claude/skills/to-spec/apm.yml: sha256:1fbb76efc965b9f2e943037219af8f11d24d59bb559f3ca0001b8dc8fc1f5782
     .claude/skills/to-tickets/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
-    .claude/skills/to-tickets/SKILL.md: sha256:5fe52e91b84b0a57fd56b626e297514f4acdd15a92225551e77d53f7cb7ee856
+    .claude/skills/to-tickets/SKILL.md: sha256:992040d668e7da7df936dcf1115a6432a3cb1a78f7bd6bf9a9755a949cf30905
     .claude/skills/to-tickets/agents/openai.yaml: sha256:21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090
     .claude/skills/to-tickets/apm.yml: sha256:4006f8039ce38a00933d5e57f63b0ee737ff3ad3d6808a4fa7f362a78b491901
     .claude/skills/triage/AGENT-BRIEF.md: sha256:7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f
@@ -578,7 +578,7 @@ dependencies:
     .claude/skills/writing-for-agents/agents/openai.yaml: sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b
   source: local
   local_path: ./dist
-  content_hash: sha256:8e801213a5e98117a2c5864c7247801879bb403cbcc7cc91bc5d805edf66b62d
+  content_hash: sha256:1f1c0acf23c49e87443bb97a7f83730314596f3e8d03182b6eb669d1ec321ca7
   skill_subset:
   - '*'
   declared_license: MIT
@@ -834,7 +834,7 @@ deployments:
   owners:
   - ./dist
   active_owner: ./dist
-  content_hash: sha256:21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801
+  content_hash: sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/domain-modeling/LICENSE
@@ -1743,7 +1743,7 @@ deployments:
   owners:
   - ./dist
   active_owner: ./dist
-  content_hash: sha256:5fe52e91b84b0a57fd56b626e297514f4acdd15a92225551e77d53f7cb7ee856
+  content_hash: sha256:992040d668e7da7df936dcf1115a6432a3cb1a78f7bd6bf9a9755a949cf30905
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/to-tickets/agents/openai.yaml
@@ -2247,7 +2247,7 @@ deployments:
   owners:
   - ./dist
   active_owner: ./dist
-  content_hash: sha256:21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801
+  content_hash: sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6
 - kind: project-relative
   target: claude
   value: .claude/skills/domain-modeling/LICENSE
@@ -3156,7 +3156,7 @@ deployments:
   owners:
   - ./dist
   active_owner: ./dist
-  content_hash: sha256:5fe52e91b84b0a57fd56b626e297514f4acdd15a92225551e77d53f7cb7ee856
+  content_hash: sha256:992040d668e7da7df936dcf1115a6432a3cb1a78f7bd6bf9a9755a949cf30905
 - kind: project-relative
   target: claude
   value: .claude/skills/to-tickets/agents/openai.yaml

@@ -9,7 +9,7 @@ Edit only through scripts/update-upstream.sh. Rows marked yes are skipped by the
 | code-review | skills/engineering/code-review | 7739eaed7f8f3915437a8def198a6d0d7206dbc7 | no | code-review |
 | codebase-design | skills/engineering/codebase-design | 7739eaed7f8f3915437a8def198a6d0d7206dbc7 | no | codebase-design |
 | diagnosing-bugs | skills/engineering/diagnosing-bugs | f3fc5632f401156837ee3872f14fe33ccf1024ea | no | diagnosing-bugs |
-| domain-modeling | skills/engineering/domain-modeling | d80fa0f4ebe0c5714af0adf8670336065233ecc6 | no | domain-modeling |
+| domain-modeling | skills/engineering/domain-modeling | 2b7ab8c9471fad3fca0a9c0c9e1f52153408172b | no | domain-modeling |
 | grill-with-docs | skills/engineering/grill-with-docs | 447ca70872026d5b79d6073a546dac082117fed7 | no | grill-with-docs |
 | implement | skills/engineering/implement | 6d6a5b9072f47ee7ba1d972d8ce0ee98b7ed4394 | no | implement |
 | implement-spec | skills/engineering/implement-spec | a496f5513d4a4cf889bc48e189e579f4b0bdf6aa | no | implement-spec |
@@ -21,7 +21,7 @@ Edit only through scripts/update-upstream.sh. Rows marked yes are skipped by the
 | setup-matt-pocock-skills | skills/engineering/setup-matt-pocock-skills | 59db609eb1e18aaf59b63284d0e52255aff0c63c | no | setup-alf |
 | tdd | skills/engineering/tdd | 3f599139104dfceabc7754eeb91319802f85e042 | no | tdd |
 | to-spec | skills/engineering/to-spec | 5c89081d4bbeb3d039a42093653f90bb698d780e | no | to-spec |
-| to-tickets | skills/engineering/to-tickets | 9e2abf8611a345efbf779aacb171cff015bcdeb6 | no | to-tickets |
+| to-tickets | skills/engineering/to-tickets | 255351f0a1d3a3a1b6fcf87200c1110f5e8c5777 | no | to-tickets |
 | triage | skills/engineering/triage | d80fa0f4ebe0c5714af0adf8670336065233ecc6 | no | triage |
 | wayfinder | skills/engineering/wayfinder | 7739eaed7f8f3915437a8def198a6d0d7206dbc7 | no | wayfinder |
 | wizard | skills/engineering/wizard | 49dd158d1076134a641b33efb035946536778336 | no | wizard |
