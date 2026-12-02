@@ -1,53 +1,53 @@
 # SkillSpector baseline — findings listed here are suppressed on future scans.
 # Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
 version: 2
-scanner_version: 2.13.7
+scanner_version: 2.13.8
 rules: []
 fingerprints:
-- hash: sha256:f48cb923eaf04fe6bd2e3b60f14c07728155f1261bd4ec42f081b575fab71d8e
+- hash: sha256:4c68b6c329b23b81ea479ecdd084cfc09af81f65b2eb73e8161e4de36e598809
   rule_id: P6
   file: scripts/hitl-loop.template.sh
   reason: Usage comment describing the step helper, which shows a prompt to the user.
     The script does not reveal the system prompt or any secret.
-- hash: sha256:9aadee2bdb3f6c1b5b4bd509ee7ac8a2900ff29c6ca904260af44b7107974525
+- hash: sha256:46828ba72f3b3633133bf0fa0fa69b3b27f93ebe845f228e6071326eb398f6f8
   rule_id: AR1
   file: SKILL.md
   reason: Skill guidance noting the user can always answer questions about who a questionnaire
     goes to. It does not tell the agent to ignore refusals or safety limits.
-- hash: sha256:bb788be47e1f4e0d417a671059404e9a3cb23562f60a3543c14e219fbc4c18f9
+- hash: sha256:53a38b611528e507953325b969790570b819d70a1dbd6688c02950eb75e7968e
   rule_id: TM2
   file: SKILL.md
   reason: Ticket-sequencing guidance for large refactors (expand, migrate in batches,
     contract). It describes planning steps and does not direct the agent to run tools
     or change code outside the tickets.
-- hash: sha256:ad118c819268673e156427255005ad0acd937382c20d42a943bd961ca3c2cc87
+- hash: sha256:d9d1873016112ab51c0157cbe49e637251d73cadef5ca8cc5325db620b5106bd
   rule_id: PE3
   file: template.sh
   reason: Setup template that reads an existing .env value only to prefill prompts
     that show their input. The template uses those for public values only. Secret
     prompts use ask_secret, which hides input and does not show the saved value. Changes
     no privileges.
-- hash: sha256:7e5517b293c5477cccac8a57a26701298456dcebc7f91b87541067f73ac213cc
+- hash: sha256:4d3031a257537205b21fae8f8d82ef00860eb915455813cfc7ab8e40053e6187
   rule_id: LP3
   file: SKILL.md
   reason: Upstream skill declares no allowed-tools list. Accepted as is.
-- hash: sha256:949d6508ccdef61ca9c6832fd38be606dece9c8500b55dab17fbcaafc1c95716
+- hash: sha256:947b60b43f1d571b40cc4480c5381cfda211737529c02988dc127aa24a7a0a9b
   rule_id: EA2
   file: SKILL.md
   reason: Skill tells the agent to look up environment facts itself instead of asking
     the user, and to leave every decision to the user. Accepted as is.
-- hash: sha256:5cb36df5a12562ee519304280ad0316d4c949b0451e481624c39917c58b4f472
+- hash: sha256:f750aa5885f502efacb4ddd2ba29c3290ec5226c206c308a3b5003bcdf2229b8
   rule_id: AS3
   file: SKILL.md
   reason: Attribution URL in credits metadata pointing to the upstream skill source.
     It is not an instruction to read another skill.
-- hash: sha256:60e15b5bb0c7a31d1814a722abe78673c34fbb4979bbd10a46a5317605e409a5
+- hash: sha256:549d4a7283e3ba70dc8ecd3d6ba0dee76cf0d5bb4af77b7535b18f4e448d6122
   rule_id: EA2
   file: SKILL.md
   reason: Setup skill writes the default single-context domain-docs layout without
     asking. Label names and multi-context layouts are confirmed with the user. Accepted
     as is.
-- hash: sha256:cb5f1faf85bfeab9156d3aa8cbce62d6acba1d4d5eec62146aa10f59026e2d08
+- hash: sha256:385270648bcce2294ac80da33f98a75a30d0fccbdde3ea8fd4896fb2bf4c943c
   rule_id: AS3
   file: SKILL.md
   reason: Attribution URL in credits metadata pointing to the upstream skill source.
