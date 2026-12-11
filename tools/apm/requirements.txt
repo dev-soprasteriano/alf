@@ -181,9 +181,9 @@ anyio==4.16.0 \
     # via
     #   httpx2
     #   openai
-apm-cli==0.39.1 \
-    --hash=sha256:af1636869ee0217129549f16d8ac9e645c77af5a6d4fbfc9dbd08e47bdefd0da \
-    --hash=sha256:b569fea62e19504a8d5fd4983f765241eacebd4d7f64465c105b755450b67b96
+apm-cli==0.40.0 \
+    --hash=sha256:50b816906c13cc0c316d1dfd3e3ac953f871f65020c22ca7d91b19e147393631 \
+    --hash=sha256:ca856a850570f8a1b7d8af1d2ff8372d4bee775ce3a47a89398674db2c338be7
     # via -r requirements.in
 attrs==26.1.0 \
     --hash=sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309 \
