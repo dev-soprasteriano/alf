@@ -181,9 +181,9 @@ anyio==4.16.0 \
     # via
     #   httpx2
     #   openai
-apm-cli==0.39.1 \
-    --hash=sha256:af1636869ee0217129549f16d8ac9e645c77af5a6d4fbfc9dbd08e47bdefd0da \
-    --hash=sha256:b569fea62e19504a8d5fd4983f765241eacebd4d7f64465c105b755450b67b96
+apm-cli==1.0.0 \
+    --hash=sha256:1fe0945e4be004d002ba46e8c6b37be3ade7af785c5cb684a7ba3098ab57b0b5 \
+    --hash=sha256:86cfd137b472fd37f5b93b7b347c3d79f8b8c95a79662795a5d0ac8181708f96
     # via -r requirements.in
 attrs==26.1.0 \
     --hash=sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309 \
@@ -400,9 +400,9 @@ condense-json==1.1 \
     --hash=sha256:8a59e214643d92b7daf360a8e6601040e535d8b9925ff6b34bb723d8fbc62f48 \
     --hash=sha256:c455b54bbbab89a69f598b09f2003a89b738df20d30e6aa341c495401ec5b349
     # via llm
-filelock==4.2.10 \
-    --hash=sha256:9479aaeb4db20b5a53e3da28493edd24720b66b8a0b84030aa56ccdf243d6857 \
-    --hash=sha256:fcc3c0cb8bfe7f4b3bb0e231c04b15dbad068cb3c2515f343d8fde4dce93bd5d
+filelock==4.7.0 \
+    --hash=sha256:4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b \
+    --hash=sha256:e8bd243a446fc6d5b72beaf66ea9c8fe861b9c9282cd22866c41e9899182c076
     # via apm-cli
 frozenlist==1.8.0 \
     --hash=sha256:0325024fe97f94c41c08872db482cf8ac4800d80e79222c6b0b7b162d5b13686 \
@@ -1312,9 +1312,9 @@ toml==0.10.2 \
     --hash=sha256:806143ae5bfb6a3c6e736a764057db0e6a0e05e338b5630894a5f779cabb4f9b \
     --hash=sha256:b3bda1d108d5dd99f4a20d24d9c348e91c4db7ab1b749200bded2f839ccbe68f
     # via apm-cli
-tomlkit==0.15.2 \
-    --hash=sha256:05562412163a3037b94497385fb7f9204c637bc605af7a48199e41cf2272f437 \
-    --hash=sha256:83e32755ba1d20d9340bd069ee97e9f6232ba2346b63ffcba425de01f7e327a6
+tomlkit==0.15.3 \
+    --hash=sha256:a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1 \
+    --hash=sha256:b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81
     # via apm-cli
 truststore==0.10.5 \
     --hash=sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd \
